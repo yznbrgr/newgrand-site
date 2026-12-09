@@ -1,0 +1,35 @@
+:root{--cream:#FFF3E8;--peach:#FFE2CC;--apricot:#FFD0A8;--orange:#C2410C;--ink:#3B2416;--muted:#7A5A48;--card:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.6}
+a{color:var(--orange)}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+header.site{padding:22px 0}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:20px}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600;font-size:16px}
+nav a:hover,nav a[aria-current]{color:var(--orange)}
+.hero{text-align:center;padding:36px 0 24px}
+.hero img{width:132px;height:132px;border-radius:30px;box-shadow:0 12px 30px rgba(194,65,12,.18)}
+.hero h1{font-size:48px;line-height:1.1;margin:22px 0 8px;letter-spacing:-.5px}
+.hero p.lead{font-size:22px;color:var(--muted);margin:0 0 26px}
+.badge{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px}
+.badge.soon{background:var(--peach);color:var(--orange)}
+.panel{background:linear-gradient(160deg,var(--peach),var(--apricot));border-radius:28px;padding:30px 28px;margin:28px 0}
+.panel h2{margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:28px 0}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 4px 14px rgba(59,36,22,.06)}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.big{font-size:40px;font-weight:800;color:var(--orange);line-height:1}
+main.doc{padding-top:8px;padding-bottom:24px}
+main.doc h1{font-size:36px;line-height:1.15;margin:16px 0 4px}
+main.doc .meta{color:var(--muted);margin:0 0 24px}
+main.doc h2{font-size:22px;margin:30px 0 6px}
+.qa{background:var(--card);border-radius:22px;padding:20px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(59,36,22,.06)}
+main.doc .qa h2{margin:0 0 6px;font-size:19px}
+.qa p{margin:0}
+footer.site{padding:30px 0 40px;color:var(--muted);font-size:15px;text-align:center}
+footer.site a{color:var(--muted);margin:0 8px}
+@media (max-width:520px){.hero h1{font-size:38px}nav a{margin-left:12px;font-size:15px}.brand span{display:none}}
